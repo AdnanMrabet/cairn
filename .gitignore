@@ -1,0 +1,25 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+*.log
+__pycache__/
+.pytest_cache/
+.gltest_cache/
+artifacts/
+.DS_Store
+
+# deploy/seed/build helper scripts and their outputs (never committed)
+_deploy.mjs
+_seed.mjs
+_deploy.out
+_seed.out
+_deploy.ps1
+_seed.ps1
+_build.ps1
+_rebuild.ps1
+_copynm.ps1
+_install.ps1
+_run_test.ps1
+studionet_test.log
